@@ -1,0 +1,40 @@
+# STM32 / Keil MDK Build Output
+M-D-K-ARM/Objects/
+M-D-K-ARM/Listings/
+M-D-K-ARM/DebugConfig/
+*.uvguix.*
+*.uvoptx
+*.crf
+*.d
+*.o
+*.dep
+*.htm
+*.lnp
+*.iex
+*.axf
+*.bin
+*.elf
+*.hex
+*.sct
+*.scvd
+*.lst
+*.map
+*.build_log.htm
+
+# FreeRTOS (用户需自行拷贝)
+Middleware/FreeRTOS/
+
+# STM32CubeF1 HAL Driver (用户需自行拷贝)
+Drivers/STM32F1xx_HAL_Driver/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
